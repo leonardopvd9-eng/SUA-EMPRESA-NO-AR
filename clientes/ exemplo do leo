@@ -1,0 +1,452 @@
+Commit Message<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impulso Digital | Marketing Digital em Ribeirão Preto</title>
+  <meta name="description" content="Estratégias personalizadas de marketing digital, desenvolvimento de sites, gestão de redes sociais e copywriting em Ribeirão Preto.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Poppins', 'system-ui', 'sans-serif']
+          },
+          colors: {
+            navy: { DEFAULT: '#0B1F3A', 800: '#10294d', 700: '#173761' },
+            brand: { DEFAULT: '#1D4ED8', light: '#EAF1FF', dark: '#1E40AF' },
+            accent: { DEFAULT: '#F97316', dark: '#EA580C', light: '#FFF1E6' }
+          },
+          boxShadow: {
+            soft: '0 10px 40px -10px rgba(11,31,58,0.15)',
+            glow: '0 12px 30px -8px rgba(249,115,22,0.55)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { -webkit-font-smoothing: antialiased; }
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(37,211,102,.6); }
+      70% { box-shadow: 0 0 0 18px rgba(37,211,102,0); }
+      100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+    }
+    .wa-pulse { animation: pulseRing 2s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .wa-pulse { animation: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+
+<body class="font-sans text-slate-700 bg-white">
+  <!--
+    NOTAS PARA O CLIENTE:
+    1) Nome da empresa: "Impulso Digital" é um nome provisório. Substitua em todo o arquivo pelo nome real.
+    2) WhatsApp: o número informado foi "16 99258-46211" (12 dígitos com DDD, um a mais que o padrão brasileiro de 11).
+       Confira o número e, se necessário, ajuste o link wa.me (formato: 55 + DDD + número) nos 4 locais em que aparece.
+  -->
+
+  <!-- HEADER -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/90 backdrop-blur border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-2 font-display font-bold text-xl text-navy">
+        <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brand text-white">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>
+        </span>
+        Impulso<span class="text-accent">Digital</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-navy">
+        <a href="#servicos" class="hover:text-accent transition">Serviços</a>
+        <a href="#sobre" class="hover:text-accent transition">Quem Somos</a>
+        <a href="#diferenciais" class="hover:text-accent transition">Diferenciais</a>
+        <a href="#depoimentos" class="hover:text-accent transition">Depoimentos</a>
+        <a href="#contato" class="rounded-full bg-accent px-6 py-2.5 text-white font-semibold hover:bg-accent-dark transition shadow-glow">Fale Conosco</a>
+      </nav>
+
+      <button id="menuBtn" class="md:hidden p-2 text-navy" aria-label="Abrir menu" aria-expanded="false">
+        <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-100 bg-white">
+      <div class="px-5 py-4 flex flex-col gap-4 text-navy font-medium">
+        <a href="#servicos" class="mobile-link">Serviços</a>
+        <a href="#sobre" class="mobile-link">Quem Somos</a>
+        <a href="#diferenciais" class="mobile-link">Diferenciais</a>
+        <a href="#depoimentos" class="mobile-link">Depoimentos</a>
+        <a href="#contato" class="mobile-link rounded-full bg-accent px-6 py-3 text-center text-white font-semibold">Fale Conosco</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="relative pt-20 min-h-[100vh] flex items-center overflow-hidden bg-navy">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80"
+           alt="Equipe trabalhando em estratégias de marketing digital"
+           class="absolute inset-0 h-full w-full object-cover opacity-30">
+      <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-brand/40"></div>
+
+      <div class="relative max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-32">
+        <div class="max-w-3xl">
+          <span class="inline-block rounded-full bg-white/10 border border-white/20 px-4 py-1.5 text-sm font-medium text-orange-200 mb-6">
+            Marketing Digital em Ribeirão Preto
+          </span>
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-7xl leading-tight text-white">
+            Transforme Sua <span class="text-accent">Presença Digital</span>
+          </h1>
+          <p class="mt-6 text-lg sm:text-xl text-slate-200 max-w-2xl">
+            Estratégias personalizadas para impulsionar seu negócio.
+          </p>
+          <div class="mt-10 flex flex-col sm:flex-row gap-4">
+            <a href="#contato" class="inline-flex items-center justify-center gap-2 rounded-full bg-accent px-8 py-4 font-semibold text-white text-lg shadow-glow hover:bg-accent-dark hover:-translate-y-0.5 transition">
+              Comece Agora
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+            </a>
+            <a href="#servicos" class="inline-flex items-center justify-center rounded-full border border-white/30 px-8 py-4 font-semibold text-white text-lg hover:bg-white/10 transition">
+              Conheça os Serviços
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center reveal">
+          <span class="text-accent font-semibold uppercase tracking-wider text-sm">O que fazemos</span>
+          <h2 class="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-navy">Nossos Serviços</h2>
+          <p class="mt-5 text-lg text-slate-600">
+            Oferecemos soluções completas para fortalecer sua marca e maximizar suas vendas:
+          </p>
+        </div>
+
+        <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Card 1 -->
+          <article class="reveal group overflow-hidden rounded-2xl bg-white shadow-soft border border-slate-100 hover:-translate-y-2 transition duration-300">
+            <div class="h-44 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Análise de dados de marketing digital em notebook" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500">
+            </div>
+            <div class="p-6">
+              <div class="-mt-12 mb-4 relative inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand text-white shadow-lg">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"/><path stroke-linecap="round" stroke-linejoin="round" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"/></svg>
+              </div>
+              <h3 class="font-display font-semibold text-lg text-navy">Consultoria em Marketing Digital</h3>
+              <p class="mt-2 text-slate-600 text-sm leading-relaxed">Estrategistas prontos para alavancar seus resultados.</p>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="reveal group overflow-hidden rounded-2xl bg-white shadow-soft border border-slate-100 hover:-translate-y-2 transition duration-300">
+            <div class="h-44 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Desenvolvimento de sites em notebook" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500">
+            </div>
+            <div class="p-6">
+              <div class="-mt-12 mb-4 relative inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent text-white shadow-lg">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <h3 class="font-display font-semibold text-lg text-navy">Desenvolvimento de Sites</h3>
+              <p class="mt-2 text-slate-600 text-sm leading-relaxed">Portais funcionais e atraentes que convertem visitantes em clientes.</p>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="reveal group overflow-hidden rounded-2xl bg-white shadow-soft border border-slate-100 hover:-translate-y-2 transition duration-300">
+            <div class="h-44 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=80" alt="Smartphone com aplicativos de redes sociais" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500">
+            </div>
+            <div class="p-6">
+              <div class="-mt-12 mb-4 relative inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand text-white shadow-lg">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+              </div>
+              <h3 class="font-display font-semibold text-lg text-navy">Gestão de Redes Sociais</h3>
+              <p class="mt-2 text-slate-600 text-sm leading-relaxed">Conexões autênticas que geram engajamento e fidelização.</p>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="reveal group overflow-hidden rounded-2xl bg-white shadow-soft border border-slate-100 hover:-translate-y-2 transition duration-300">
+            <div class="h-44 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="Redação de conteúdo e copywriting" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500">
+            </div>
+            <div class="p-6">
+              <div class="-mt-12 mb-4 relative inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent text-white shadow-lg">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+              </div>
+              <h3 class="font-display font-semibold text-lg text-navy">Criação de Conteúdo e Copywriting</h3>
+              <p class="mt-2 text-slate-600 text-sm leading-relaxed">Textos persuasivos que capturam a essência da sua marca.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="py-20 lg:py-28 bg-brand-light">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div class="reveal relative">
+          <div class="absolute -top-4 -left-4 h-full w-full rounded-3xl bg-accent/20"></div>
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1000&q=80"
+               alt="Equipe criativa reunida discutindo estratégias" loading="lazy"
+               class="relative rounded-3xl shadow-soft w-full h-[420px] lg:h-[500px] object-cover">
+          <div class="absolute -bottom-6 -right-2 sm:right-6 bg-white rounded-2xl shadow-soft px-6 py-4 flex items-center gap-3">
+            <span class="flex h-12 w-12 items-center justify-center rounded-full bg-accent-light text-accent">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </span>
+            <div>
+              <p class="font-display font-semibold text-navy leading-tight">Ribeirão Preto</p>
+              <p class="text-sm text-slate-500">São Paulo</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <span class="text-accent font-semibold uppercase tracking-wider text-sm">Sobre nós</span>
+          <h2 class="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-navy">Quem Somos</h2>
+          <p class="mt-6 text-lg text-slate-600 leading-relaxed">
+            Na Impulso Digital, somos apaixonados por ajudar negócios a se destacarem no mundo digital. Com uma equipe especializada e criativa, nossa missão é transformar desafios em oportunidades. Localizados em Ribeirão Preto, estamos prontos para levar sua marca ao próximo nível.
+          </p>
+          <a href="#contato" class="mt-8 inline-flex items-center gap-2 font-semibold text-brand hover:text-accent transition">
+            Fale com nossa equipe
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section id="diferenciais" class="py-20 lg:py-28 bg-navy relative overflow-hidden">
+      <div class="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-brand/30 blur-3xl"></div>
+      <div class="absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-accent/20 blur-3xl"></div>
+
+      <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center reveal">
+          <span class="text-accent font-semibold uppercase tracking-wider text-sm">Diferenciais</span>
+          <h2 class="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white">Por Que Escolher a Impulso Digital?</h2>
+        </div>
+
+        <div class="mt-14 grid gap-6 md:grid-cols-3">
+          <div class="reveal rounded-2xl bg-white/5 border border-white/10 p-8 hover:bg-white/10 transition">
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-accent text-white mb-6">
+              <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+            </div>
+            <h3 class="font-display font-semibold text-xl text-white">Abordagem Personalizada</h3>
+            <p class="mt-3 text-slate-300 leading-relaxed">Cada negócio é único. Criamos estratégias sob medida para você.</p>
+          </div>
+
+          <div class="reveal rounded-2xl bg-white/5 border border-white/10 p-8 hover:bg-white/10 transition">
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-brand text-white mb-6">
+              <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <h3 class="font-display font-semibold text-xl text-white">Experiência Comprovada</h3>
+            <p class="mt-3 text-slate-300 leading-relaxed">Resultados eficazes para diversos nichos de mercado.</p>
+          </div>
+
+          <div class="reveal rounded-2xl bg-white/5 border border-white/10 p-8 hover:bg-white/10 transition">
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-accent text-white mb-6">
+              <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+            </div>
+            <h3 class="font-display font-semibold text-xl text-white">Suporte Dedicado</h3>
+            <p class="mt-3 text-slate-300 leading-relaxed">Nossa equipe está sempre pronta para ajudar, desde o início até o sucesso.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center reveal">
+          <span class="text-accent font-semibold uppercase tracking-wider text-sm">Depoimentos</span>
+          <h2 class="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-navy">O que Nossos Clientes Dizem</h2>
+        </div>
+
+        <div class="mt-14 grid gap-8 md:grid-cols-2 max-w-5xl mx-auto">
+          <figure class="reveal rounded-3xl bg-white p-8 lg:p-10 shadow-soft border border-slate-100 relative">
+            <svg class="absolute top-6 right-8 h-12 w-12 text-accent/20" fill="currentColor" viewBox="0 0 24 24"><path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/></svg>
+            <div class="flex gap-1 text-accent mb-5" aria-label="5 estrelas">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <blockquote class="text-lg text-slate-700 italic leading-relaxed">
+              "A Impulso Digital transformou completamente a nossa presença digital! Os resultados foram além do esperado."
+            </blockquote>
+            <figcaption class="mt-6 flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80" alt="João Silva" loading="lazy" class="h-14 w-14 rounded-full object-cover ring-2 ring-accent">
+              <div>
+                <p class="font-display font-semibold text-navy">João Silva</p>
+                <p class="text-sm text-slate-500">Empresário</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal rounded-3xl bg-white p-8 lg:p-10 shadow-soft border border-slate-100 relative">
+            <svg class="absolute top-6 right-8 h-12 w-12 text-brand/20" fill="currentColor" viewBox="0 0 24 24"><path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/></svg>
+            <div class="flex gap-1 text-accent mb-5" aria-label="5 estrelas">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <blockquote class="text-lg text-slate-700 italic leading-relaxed">
+              "A equipe é extremamente profissional e criativa. Altamente recomendados!"
+            </blockquote>
+            <figcaption class="mt-6 flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Maria Santos" loading="lazy" class="h-14 w-14 rounded-full object-cover ring-2 ring-brand">
+              <div>
+                <p class="font-display font-semibold text-navy">Maria Santos</p>
+                <p class="text-sm text-slate-500">Proprietária de Loja</p>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="py-20 lg:py-28 bg-gradient-to-br from-brand-dark via-brand to-navy relative overflow-hidden">
+      <div class="absolute -top-20 -left-20 h-80 w-80 rounded-full bg-accent/20 blur-3xl"></div>
+      <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div class="reveal text-white">
+          <span class="text-orange-300 font-semibold uppercase tracking-wider text-sm">Contato</span>
+          <h2 class="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl leading-tight">Pronto Para Transformar Seu Negócio?</h2>
+          <p class="mt-5 text-lg text-blue-100">Entre em contato conosco e descubra como podemos ajudar.</p>
+
+          <ul class="mt-10 space-y-5">
+            <li class="flex items-center gap-4">
+              <span class="flex h-12 w-12 items-center justify-center rounded-full bg-white/10 border border-white/20 text-orange-300">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </span>
+              <a href="https://wa.me/55169925846211" target="_blank" rel="noopener" class="text-lg font-semibold hover:text-orange-300 transition">16 99258-46211</a>
+            </li>
+            <li class="flex items-center gap-4">
+              <span class="flex h-12 w-12 items-center justify-center rounded-full bg-white/10 border border-white/20 text-orange-300">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </span>
+              <span class="text-lg">Ribeirão Preto – SP</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="reveal">
+          <form id="contactForm" class="rounded-3xl bg-white p-8 lg:p-10 shadow-2xl space-y-5" novalidate>
+            <div>
+              <label for="nome" class="block text-sm font-semibold text-navy mb-2">Nome</label>
+              <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Seu nome completo"
+                     class="w-full rounded-xl border border-slate-200 px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-brand focus:ring-4 focus:ring-brand/15 outline-none transition">
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-semibold text-navy mb-2">E-mail</label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="voce@email.com"
+                     class="w-full rounded-xl border border-slate-200 px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-brand focus:ring-4 focus:ring-brand/15 outline-none transition">
+            </div>
+            <div>
+              <label for="telefone" class="block text-sm font-semibold text-navy mb-2">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" required autocomplete="tel" placeholder="(16) 90000-0000"
+                     class="w-full rounded-xl border border-slate-200 px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-brand focus:ring-4 focus:ring-brand/15 outline-none transition">
+            </div>
+            <div>
+              <label for="mensagem" class="block text-sm font-semibold text-navy mb-2">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Conte-nos sobre o seu projeto"
+                        class="w-full rounded-xl border border-slate-200 px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-brand focus:ring-4 focus:ring-brand/15 outline-none transition resize-none"></textarea>
+            </div>
+            <p id="formMsg" class="hidden text-sm font-medium rounded-lg px-4 py-3" role="alert"></p>
+            <button type="submit" class="w-full rounded-full bg-accent px-8 py-4 font-semibold text-white text-lg shadow-glow hover:bg-accent-dark hover:-translate-y-0.5 transition">
+              Enviar Mensagem
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="bg-navy text-slate-300">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+        <p class="font-display font-bold text-xl text-white">Impulso<span class="text-accent">Digital</span></p>
+        <p class="text-sm mt-1">Ribeirão Preto – SP</p>
+      </div>
+
+      <div class="flex items-center gap-4" aria-label="Redes sociais">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" class="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 hover:bg-accent text-white transition">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" class="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 hover:bg-accent text-white transition">
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.9c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.6H7.6v3.3h2.8V22h3.1z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" class="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 hover:bg-accent text-white transition">
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9.75h4V21H3V9.75zM9.75 9.75h3.8v1.54h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-4.8c0-1.15-.02-2.62-1.6-2.62-1.6 0-1.85 1.25-1.85 2.54V21h-4V9.75z"/></svg>
+        </a>
+      </div>
+
+      <p class="text-sm text-center md:text-right">© <span id="year">2025</span> Impulso Digital. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://wa.me/55169925846211?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os."
+     target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp"
+     class="wa-pulse fixed bottom-5 right-5 sm:bottom-8 sm:right-8 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-[#25D366] text-white shadow-2xl hover:scale-110 transition">
+    <svg class="h-9 w-9" fill="currentColor" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.89 6.99c0 5.45-4.44 9.88-9.88 9.88zM20.52 3.45A11.8 11.8 0 0012.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 005.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/></svg>
+  </a>
+
+  <script>
+    // Menu mobile
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('hidden') === false;
+      menuBtn.setAttribute('aria-expanded', open);
+    });
+    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Ano do rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Animação de entrada
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Formulário: valida e envia os dados para o WhatsApp
+    const form = document.getElementById('contactForm');
+    const formMsg = document.getElementById('formMsg');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nome = form.nome.value.trim();
+      const email = form.email.value.trim();
+      const telefone = form.telefone.value.trim();
+      const mensagem = form.mensagem.value.trim();
+
+      formMsg.classList.remove('hidden', 'bg-green-50', 'text-green-700', 'bg-red-50', 'text-red-700');
+
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if (!nome || !emailOk || telefone.replace(/\D/g, '').length < 10 || !mensagem) {
+        formMsg.textContent = 'Por favor, preencha todos os campos corretamente.';
+        formMsg.classList.add('bg-red-50', 'text-red-700');
+        return;
+      }
+
+      const texto = `Olá! Meu nome é ${nome}.\nE-mail: ${email}\nTelefone: ${telefone}\n\nMensagem: ${mensagem}`;
+      formMsg.textContent = 'Obrigado! Estamos abrindo o WhatsApp para concluir o envio da sua mensagem.';
+      formMsg.classList.add('bg-green-50', 'text-green-700');
+      window.open('https://wa.me/55169925846211?text=' + encodeURIComponent(texto), '_blank', 'no
