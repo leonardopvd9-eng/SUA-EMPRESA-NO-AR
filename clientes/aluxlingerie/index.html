@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>A Lux Lingerie | Lingerie e Produtos Sensuais com Envio para Todo o Brasil</title>
-  <meta name="description" content="A Lux Lingerie: lingerie, roupas íntimas e produtos sensuais que elevam sua autoestima. Envio rápido e discreto para todo o Brasil.">
-  <meta name="theme-color" content="#4a0e1f">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lux Lingerie | Lingerie e Sexshop em Ribeirão Preto — Envios para todo o Brasil</title>
+  <meta name="description" content="Lux Lingerie: lingeries e produtos de sexshop para você se sentir à vontade, explorar seus desejos e celebrar quem você é. De Ribeirão Preto para todo o Brasil." />
+  <meta name="theme-color" content="#4a0e24" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -17,394 +17,836 @@
       theme: {
         extend: {
           fontFamily: {
-            display: ['"Playfair Display"', 'serif'],
-            sans: ['Montserrat', 'sans-serif']
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
           },
           colors: {
-            wine: { 50:'#fdf2f4', 100:'#fbe6ea', 200:'#f5c6d0', 300:'#e99aab', 600:'#8a1c3b', 700:'#6d1530', 800:'#531126', 900:'#3a0b1a', 950:'#240710' },
-            gold: { 300:'#ff80c8', 400:'#ff1493', 500:'#ff1493', 600:'#e6007e' },
-            blush: '#fbf3f1'
-          }
-        }
-      }
-    }
+            wine: {
+              50: '#fdf2f5', 100: '#fbe6ec', 200: '#f6c9d5', 300: '#ee9fb4', 400: '#e16a8a',
+              500: '#c93d65', 600: '#a82049', 700: '#7f1636', 800: '#5c0f28', 900: '#4a0e24', 950: '#2a0614',
+            },
+            gold: { 300: '#ecd9a8', 400: '#e0c274', 500: '#c9a24d', 600: '#a9822f' },
+            ink: '#14090d',
+            blush: '#fbf3f1',
+          },
+          boxShadow: {
+            soft: '0 10px 40px -10px rgba(74,14,36,.25)',
+            glow: '0 0 0 6px rgba(201,162,77,.15)',
+          },
+        },
+      },
+    };
   </script>
 
   <style>
     html { scroll-behavior: smooth; }
-    body { font-family: 'Montserrat', sans-serif; }
+    body { font-family: 'Inter', sans-serif; }
     .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
     .reveal.visible { opacity: 1; transform: none; }
-    .img-fallback { background: linear-gradient(135deg, #6d1530, #240710); }
-    @keyframes pulseRing { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.55); } 70% { box-shadow: 0 0 0 18px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
+    .img-fallback { background: linear-gradient(135deg, #4a0e24, #a82049 60%, #c9a24d); }
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(37,211,102,.55); }
+      70% { box-shadow: 0 0 0 18px rgba(37,211,102,0); }
+      100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+    }
     .wa-pulse { animation: pulseRing 2.2s infinite; }
-    @media (prefers-reduced-motion: reduce) { .reveal { transition: none; opacity: 1; transform: none; } .wa-pulse { animation: none; } html { scroll-behavior: auto; } }
+    .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .field { width: 100%; border-radius: .75rem; border: 1px solid #f6c9d5; background: #fff; padding: .7rem .9rem; font-size: .95rem; outline: none; transition: border-color .2s, box-shadow .2s; }
+    .field:focus { border-color: #c9a24d; box-shadow: 0 0 0 4px rgba(201,162,77,.2); }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { transition: none; opacity: 1; transform: none; }
+      .wa-pulse { animation: none; }
+      html { scroll-behavior: auto; }
+    }
   </style>
 </head>
 
-<body class="bg-blush text-wine-950 antialiased">
+<body class="bg-blush text-ink antialiased">
+
+<!-- ======================= SITE PÚBLICO ======================= -->
+<div id="site">
 
   <!-- HEADER -->
-  <header class="fixed top-0 inset-x-0 z-40 bg-wine-950/80 backdrop-blur-md border-b border-white/10">
-    <div class="max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between">
-      <a href="#inicio" class="font-display text-2xl md:text-3xl text-white tracking-wide">
-        A Lux <span class="text-gold-400 italic">Lingerie</span>
+  <header id="header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-2 text-white">
+        <span class="font-serif text-2xl sm:text-3xl font-semibold tracking-wide">Lux<span class="text-gold-400">.</span></span>
+        <span class="hidden sm:inline text-[11px] uppercase tracking-[.35em] text-gold-300 mt-1">Lingerie</span>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-white/85">
-        <a href="#destaques" class="hover:text-gold-400 transition">Destaques</a>
-        <a href="#categorias" class="hover:text-gold-400 transition">Categorias</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-white/90" aria-label="Menu principal">
+        <a href="#inicio" class="hover:text-gold-400 transition">Início</a>
+        <a href="#lingerie" class="hover:text-gold-400 transition">Lingerie</a>
+        <a href="#sexshop" class="hover:text-gold-400 transition">Sexshop</a>
         <a href="#sobre" class="hover:text-gold-400 transition">Sobre</a>
-        <a href="#diferenciais" class="hover:text-gold-400 transition">Diferenciais</a>
-        <a href="#depoimentos" class="hover:text-gold-400 transition">Depoimentos</a>
-        <a href="https://wa.me/5516992453382?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20a%20cole%C3%A7%C3%A3o%20da%20A%20Lux%20Lingerie." target="_blank" rel="noopener" class="bg-gold-500 hover:bg-gold-400 text-wine-950 font-semibold px-5 py-2.5 rounded-full transition shadow-lg shadow-black/20">Fale Conosco</a>
+        <a href="#contato" class="hover:text-gold-400 transition">Contato</a>
       </nav>
 
-      <button id="menuBtn" aria-label="Abrir menu" class="lg:hidden text-white p-2">
-        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <a href="https://wa.me/5516992453382" target="_blank" rel="noopener"
+         class="hidden md:inline-flex items-center gap-2 rounded-full bg-gold-500 hover:bg-gold-400 text-wine-950 font-semibold text-sm px-5 py-2.5 transition shadow-soft">
+        WhatsApp
+      </a>
+
+      <button id="menuBtn" class="md:hidden text-white p-2" aria-label="Abrir menu" aria-expanded="false">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
 
-    <div id="mobileMenu" class="hidden lg:hidden bg-wine-950 border-t border-white/10 px-5 py-5 space-y-4 text-white/90 text-sm font-medium">
-      <a href="#destaques" class="block">Destaques</a>
-      <a href="#categorias" class="block">Categorias</a>
-      <a href="#sobre" class="block">Sobre</a>
-      <a href="#diferenciais" class="block">Diferenciais</a>
-      <a href="#depoimentos" class="block">Depoimentos</a>
-      <a href="https://wa.me/5516992453382?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20a%20cole%C3%A7%C3%A3o%20da%20A%20Lux%20Lingerie." target="_blank" rel="noopener" class="inline-block bg-gold-500 text-wine-950 font-semibold px-5 py-2.5 rounded-full">Fale Conosco</a>
+    <div id="mobileMenu" class="hidden md:hidden bg-wine-950/95 backdrop-blur border-t border-white/10">
+      <div class="px-5 py-5 flex flex-col gap-4 text-white/90 font-medium">
+        <a href="#inicio" class="mobile-link">Início</a>
+        <a href="#lingerie" class="mobile-link">Lingerie</a>
+        <a href="#sexshop" class="mobile-link">Sexshop</a>
+        <a href="#sobre" class="mobile-link">Sobre</a>
+        <a href="#contato" class="mobile-link">Contato</a>
+        <a href="https://wa.me/5516992453382" target="_blank" rel="noopener" class="mt-2 text-center rounded-full bg-gold-500 text-wine-950 font-semibold py-3">Falar pelo WhatsApp</a>
+      </div>
     </div>
   </header>
 
   <main>
     <!-- HERO -->
-    <section id="inicio" class="relative min-h-screen flex items-center img-fallback overflow-hidden">
-      <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=1920&q=80" alt="Mulher elegante em vestido vinho, transmitindo sensualidade e confiança" class="absolute inset-0 w-full h-full object-cover object-center" onerror="this.style.display='none'">
+    <section id="inicio" class="relative min-h-screen flex items-center overflow-hidden img-fallback">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=2000&q=80"
+           alt="Mulher confiante em ambiente elegante" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'" />
       <div class="absolute inset-0 bg-gradient-to-r from-wine-950/95 via-wine-900/75 to-wine-900/20"></div>
+      <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-blush to-transparent"></div>
 
-      <div class="relative max-w-7xl mx-auto px-5 lg:px-8 pt-32 pb-24 w-full">
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-8 pt-32 pb-28 w-full">
         <div class="max-w-2xl">
-          <span class="inline-block text-gold-400 uppercase tracking-[.3em] text-xs font-semibold mb-6">A Lux Lingerie · Boutique Íntima</span>
-          <h1 class="font-display text-4xl sm:text-5xl lg:text-7xl text-white leading-[1.1] font-semibold">
-            Descubra o Desejo e a <span class="italic text-gold-400">Elegância</span> em Cada Peça
+          <span class="inline-flex items-center gap-2 text-gold-300 text-xs uppercase tracking-[.3em] mb-6">
+            <span class="w-8 h-px bg-gold-400"></span> Lux Lingerie
+          </span>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-7xl leading-[1.08] text-white font-semibold">
+            Sua intimidade. <span class="italic text-gold-400">Seu estilo.</span> Seu prazer.
           </h1>
-          <p class="mt-6 text-lg md:text-xl text-white/85 font-light max-w-xl">
-            Lingerie e Produtos Sensuais Que Elevam Sua Autoestima
+          <p class="mt-6 text-lg sm:text-xl text-white/85 leading-relaxed font-light">
+            Lingeries e produtos de sexshop para você se sentir à vontade, explorar seus desejos e celebrar quem você é.
           </p>
+          <p class="mt-3 text-gold-300 font-medium">De Ribeirão Preto para todo o Brasil.</p>
+
           <div class="mt-10 flex flex-col sm:flex-row gap-4">
-            <a href="#destaques" class="inline-flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-400 text-wine-950 font-semibold px-8 py-4 rounded-full shadow-xl shadow-black/30 transition hover:-translate-y-0.5">
-              Explore Nossa Coleção
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            <a href="#lingerie" class="inline-flex justify-center items-center rounded-full bg-gold-500 hover:bg-gold-400 text-wine-950 font-semibold px-8 py-4 transition shadow-soft hover:-translate-y-0.5">
+              Ver produtos
+            </a>
+            <a href="https://wa.me/5516992453382" target="_blank" rel="noopener"
+               class="inline-flex justify-center items-center gap-2 rounded-full border border-white/50 text-white hover:bg-white hover:text-wine-900 font-semibold px-8 py-4 transition">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4h.1c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.800 1 1-3.700-.2-.4a9.800 9.800 0 0 1-1.500-5.200c0-5.400 4.400-9.800 9.900-9.800 2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.900-9.800 9.900zm5.400-7.400c-.3-.1-1.800-.9-2-1-.3-.1-.5-.1-.7.1-.2.300-.8 1-.9 1.200-.2.200-.3.200-.6.100-.3-.1-1.200-.4-2.300-1.400-.9-.8-1.400-1.700-1.600-2-.2-.3 0-.5.100-.6l.4-.5c.1-.2.200-.3.300-.5.1-.2 0-.4 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.400s1 2.800 1.200 3c.1.200 2 3.100 4.900 4.300.7.300 1.200.5 1.600.6.700.2 1.300.2 1.800.1.500-.1 1.800-.7 2-1.400.3-.7.300-1.300.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg>
+              Falar pelo WhatsApp
             </a>
           </div>
-          <div class="mt-12 flex flex-wrap gap-x-8 gap-y-3 text-sm text-white/75">
-            <span class="flex items-center gap-2"><span class="text-gold-400">✦</span> Envio discreto</span>
-            <span class="flex items-center gap-2"><span class="text-gold-400">✦</span> Todo o Brasil</span>
-            <span class="flex items-center gap-2"><span class="text-gold-400">✦</span> Atendimento exclusivo</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- LINGERIE -->
+    <section id="lingerie" class="py-24 sm:py-32 bg-blush">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+        <div class="reveal relative order-2 lg:order-1">
+          <div class="absolute -top-6 -left-6 w-full h-full rounded-[2rem] border border-gold-500/50"></div>
+          <div class="relative rounded-[2rem] overflow-hidden shadow-soft aspect-[4/5] img-fallback">
+            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=1200&q=80"
+                 alt="Moda feminina elegante" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'" />
+          </div>
+          <div class="hidden sm:block absolute -bottom-8 -right-4 w-40 h-48 rounded-2xl overflow-hidden shadow-soft border-4 border-blush img-fallback">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=80"
+                 alt="Detalhe de moda feminina" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'" />
+          </div>
+        </div>
+
+        <div class="reveal order-1 lg:order-2">
+          <span class="text-gold-600 text-xs uppercase tracking-[.3em] font-semibold">Lingerie</span>
+          <h2 class="font-serif text-4xl sm:text-5xl text-wine-900 mt-4 leading-tight">Vista-se para você</h2>
+          <p class="mt-6 text-lg text-ink/70 leading-relaxed">
+            Da delicadeza à ousadia, encontre lingeries para acompanhar seus momentos e expressar seu estilo.
+          </p>
+          <a href="#vitrine-lingerie"
+             class="mt-9 inline-flex items-center gap-3 rounded-full bg-wine-900 hover:bg-wine-700 text-white font-semibold px-8 py-4 transition shadow-soft hover:-translate-y-0.5">
+            Ver vitrine de lingeries
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m6-6-6 6-6-6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- VITRINE LINGERIE -->
+      <div id="vitrine-lingerie" class="max-w-7xl mx-auto px-5 sm:px-8 mt-24 scroll-mt-24">
+        <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
+          <div>
+            <span class="text-gold-600 text-xs uppercase tracking-[.3em] font-semibold">Vitrine</span>
+            <h3 class="font-serif text-3xl sm:text-4xl text-wine-900 mt-2">Todas as nossas lingeries</h3>
+          </div>
+          <p id="count-lingerie" class="text-sm text-ink/60"></p>
+        </div>
+        <div id="grid-lingerie" class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"></div>
+      </div>
+    </section>
+
+    <!-- SEXSHOP -->
+    <section id="sexshop" class="relative py-24 sm:py-32 bg-wine-950 text-white overflow-hidden">
+      <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-wine-600/30 blur-3xl"></div>
+      <div class="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-gold-500/10 blur-3xl"></div>
+
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+        <div class="reveal">
+          <span class="text-gold-400 text-xs uppercase tracking-[.3em] font-semibold">Sexshop</span>
+          <h2 class="font-serif text-4xl sm:text-5xl mt-4 leading-tight">Prazer também é <span class="italic text-gold-400">autocuidado</span></h2>
+          <p class="mt-6 text-lg text-white/75 leading-relaxed font-light">
+            Conheça produtos para explorar novas sensações, descobrir suas preferências e viver sua intimidade do seu jeito.
+          </p>
+          <a href="#vitrine-sexshop"
+             class="mt-9 inline-flex items-center gap-3 rounded-full bg-gold-500 hover:bg-gold-400 text-wine-950 font-semibold px-8 py-4 transition shadow-soft hover:-translate-y-0.5">
+            Ver vitrine de sexshop
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m6-6-6 6-6-6"/></svg>
+          </a>
+          <p class="mt-6 text-sm italic text-white/60 flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-7 h-7 rounded-full border border-gold-400 text-gold-400 text-[10px] font-bold not-italic">18+</span>
+            Produtos de sexshop destinados a maiores de 18 anos.
+          </p>
+        </div>
+
+        <div class="reveal grid grid-cols-2 gap-4 sm:gap-6">
+          <div class="rounded-3xl overflow-hidden aspect-[3/4] shadow-soft mt-10 img-fallback">
+            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=80"
+                 alt="Fragrância e bem-estar" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'" />
+          </div>
+          <div class="rounded-3xl overflow-hidden aspect-[3/4] shadow-soft img-fallback">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80"
+                 alt="Cosméticos e autocuidado" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'" />
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- DESTAQUES -->
-    <section id="destaques" class="py-24 lg:py-32 bg-blush">
-      <div class="max-w-7xl mx-auto px-5 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto reveal">
-          <span class="text-gold-600 uppercase tracking-[.3em] text-xs font-semibold">Seleção Especial</span>
-          <h2 class="font-display text-4xl lg:text-5xl mt-4 font-semibold text-wine-900">Destaques da Semana</h2>
-          <div class="w-16 h-px bg-gold-500 mx-auto mt-6"></div>
-          <p class="mt-6 text-wine-800/80 text-lg font-light">Nossas peças mais desejadas para realçar sua sensualidade e conforto.</p>
+      <!-- VITRINE SEXSHOP -->
+      <div id="vitrine-sexshop" class="relative max-w-7xl mx-auto px-5 sm:px-8 mt-24 scroll-mt-24">
+        <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
+          <div>
+            <span class="text-gold-400 text-xs uppercase tracking-[.3em] font-semibold">Vitrine</span>
+            <h3 class="font-serif text-3xl sm:text-4xl mt-2">Todos os nossos produtos de sexshop</h3>
+          </div>
+          <p id="count-sexshop" class="text-sm text-white/60"></p>
         </div>
-
-        <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
-          <article class="reveal group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition duration-500">
-            <div class="relative aspect-[3/4] overflow-hidden img-fallback">
-              <img loading="lazy" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Conjunto de lingerie rendado" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" onerror="this.style.display='none'">
-              <span class="absolute top-4 left-4 bg-wine-700 text-white text-xs font-semibold px-3 py-1 rounded-full">Mais vendido</span>
-            </div>
-            <div class="p-6">
-              <h3 class="font-display text-xl font-semibold text-wine-900">Conjunto Renda Noir</h3>
-              <p class="text-sm text-wine-800/70 mt-2">Renda delicada com acabamento premium e caimento perfeito.</p>
-              <a href="https://wa.me/5516992453382?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Conjunto%20Renda%20Noir." target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-wine-700 hover:text-gold-600 transition">Consultar disponibilidade →</a>
-            </div>
-          </article>
-
-          <article class="reveal group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition duration-500">
-            <div class="relative aspect-[3/4] overflow-hidden img-fallback">
-              <img loading="lazy" src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80" alt="Body sensual elegante" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" onerror="this.style.display='none'">
-              <span class="absolute top-4 left-4 bg-gold-500 text-wine-950 text-xs font-semibold px-3 py-1 rounded-full">Novidade</span>
-            </div>
-            <div class="p-6">
-              <h3 class="font-display text-xl font-semibold text-wine-900">Body Elegance</h3>
-              <p class="text-sm text-wine-800/70 mt-2">Modelagem que valoriza as curvas com muito conforto.</p>
-              <a href="https://wa.me/5516992453382?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Body%20Elegance." target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-wine-700 hover:text-gold-600 transition">Consultar disponibilidade →</a>
-            </div>
-          </article>
-
-          <article class="reveal group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition duration-500">
-            <div class="relative aspect-[3/4] overflow-hidden img-fallback">
-              <img loading="lazy" src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80" alt="Camisola de cetim" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" onerror="this.style.display='none'">
-            </div>
-            <div class="p-6">
-              <h3 class="font-display text-xl font-semibold text-wine-900">Camisola Seda Rosé</h3>
-              <p class="text-sm text-wine-800/70 mt-2">Toque acetinado e sofisticação para noites inesquecíveis.</p>
-              <a href="https://wa.me/5516992453382?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Camisola%20Seda%20Ros%C3%A9." target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-wine-700 hover:text-gold-600 transition">Consultar disponibilidade →</a>
-            </div>
-          </article>
-
-          <article class="reveal group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition duration-500">
-            <div class="relative aspect-[3/4] overflow-hidden img-fallback">
-              <img loading="lazy" src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80" alt="Lingerie em tons escuros" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" onerror="this.style.display='none'">
-              <span class="absolute top-4 left-4 bg-wine-700 text-white text-xs font-semibold px-3 py-1 rounded-full">Favorito</span>
-            </div>
-            <div class="p-6">
-              <h3 class="font-display text-xl font-semibold text-wine-900">Conjunto Bordeaux</h3>
-              <p class="text-sm text-wine-800/70 mt-2">Cor marcante e detalhes refinados para realçar sua confiança.</p>
-              <a href="https://wa.me/5516992453382?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Conjunto%20Bordeaux." target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-wine-700 hover:text-gold-600 transition">Consultar disponibilidade →</a>
-            </div>
-          </article>
-        </div>
-
-        <div class="text-center mt-14 reveal">
-          <a href="https://wa.me/5516992453382?text=Ol%C3%A1!%20Quero%20ver%20todos%20os%20destaques%20da%20semana." target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-wine-800 hover:bg-wine-700 text-white font-semibold px-8 py-4 rounded-full shadow-lg shadow-wine-900/20 transition hover:-translate-y-0.5">
-            Ver Todos os Destaques
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- CATEGORIAS -->
-    <section id="categorias" class="py-24 lg:py-32 bg-white">
-      <div class="max-w-7xl mx-auto px-5 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto reveal">
-          <span class="text-gold-600 uppercase tracking-[.3em] text-xs font-semibold">Categorias</span>
-          <h2 class="font-display text-4xl lg:text-5xl mt-4 font-semibold text-wine-900">Encontre a Sua Paixão</h2>
-          <div class="w-16 h-px bg-gold-500 mx-auto mt-6"></div>
-          <p class="mt-6 text-wine-800/80 text-lg font-light">Explore nossas categorias e descubra o que mais combina com você.</p>
-        </div>
-
-        <div class="mt-16 grid md:grid-cols-3 gap-6 lg:gap-8">
-          <a href="https://wa.me/5516992453382?text=Ol%C3%A1!%20Quero%20conhecer%20a%20linha%20de%20Lingerie." target="_blank" rel="noopener" class="reveal group relative h-[28rem] rounded-3xl overflow-hidden shadow-lg img-fallback">
-            <img loading="lazy" src="https://images.unsplash.com/photo-1583846783214-7229a91b20ed?auto=format&fit=crop&w=900&q=80" alt="Categoria Lingerie" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" onerror="this.style.display='none'">
-            <div class="absolute inset-0 bg-gradient-to-t from-wine-950/90 via-wine-950/30 to-transparent"></div>
-            <div class="absolute bottom-0 p-8">
-              <h3 class="font-display text-3xl text-white font-semibold">Lingerie</h3>
-              <p class="text-white/80 mt-2 font-light">O toque perfeito para cada ocasião.</p>
-              <span class="inline-block mt-4 text-gold-400 font-semibold text-sm group-hover:translate-x-1 transition">Explorar →</span>
-            </div>
-          </a>
-
-          <a href="https://wa.me/5516992453382?text=Ol%C3%A1!%20Quero%20conhecer%20os%20Produtos%20de%20Sexshop." target="_blank" rel="noopener" class="reveal group relative h-[28rem] rounded-3xl overflow-hidden shadow-lg img-fallback">
-            <img loading="lazy" src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=900&q=80" alt="Categoria Produtos de Sexshop" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" onerror="this.style.display='none'">
-            <div class="absolute inset-0 bg-gradient-to-t from-wine-950/90 via-wine-950/30 to-transparent"></div>
-            <div class="absolute bottom-0 p-8">
-              <h3 class="font-display text-3xl text-white font-semibold">Produtos de Sexshop</h3>
-              <p class="text-white/80 mt-2 font-light">Desperte novas experiências.</p>
-              <span class="inline-block mt-4 text-gold-400 font-semibold text-sm group-hover:translate-x-1 transition">Explorar →</span>
-            </div>
-          </a>
-
-          <a href="https://wa.me/5516992453382?text=Ol%C3%A1!%20Quero%20conhecer%20as%20Roupas%20%C3%8Dntimas." target="_blank" rel="noopener" class="reveal group relative h-[28rem] rounded-3xl overflow-hidden shadow-lg img-fallback">
-            <img loading="lazy" src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=900&q=80" alt="Categoria Roupas Íntimas" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" onerror="this.style.display='none'">
-            <div class="absolute inset-0 bg-gradient-to-t from-wine-950/90 via-wine-950/30 to-transparent"></div>
-            <div class="absolute bottom-0 p-8">
-              <h3 class="font-display text-3xl text-white font-semibold">Roupas Íntimas</h3>
-              <p class="text-white/80 mt-2 font-light">Conforto e estilo no seu dia a dia.</p>
-              <span class="inline-block mt-4 text-gold-400 font-semibold text-sm group-hover:translate-x-1 transition">Explorar →</span>
-            </div>
-          </a>
-        </div>
+        <div id="grid-sexshop" class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"></div>
       </div>
     </section>
 
     <!-- SOBRE -->
-    <section id="sobre" class="py-24 lg:py-32 bg-wine-50">
-      <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
-        <div class="relative reveal">
-          <div class="absolute -top-5 -left-5 w-full h-full border-2 border-gold-500/60 rounded-3xl"></div>
-          <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/5] img-fallback">
-            <img loading="lazy" src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=1000&q=80" alt="Mulher confiante e poderosa representando a essência da A Lux Lingerie" class="w-full h-full object-cover" onerror="this.style.display='none'">
-          </div>
-        </div>
-
+    <section id="sobre" class="py-24 sm:py-32 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
         <div class="reveal">
-          <span class="text-gold-600 uppercase tracking-[.3em] text-xs font-semibold">Nossa História</span>
-          <h2 class="font-display text-4xl lg:text-5xl mt-4 font-semibold text-wine-900">Sobre A Lux Lingerie</h2>
-          <div class="w-16 h-px bg-gold-500 mt-6"></div>
-          <p class="mt-8 text-lg text-wine-800/85 leading-relaxed font-light">
-            A marca A Lux Lingerie acredita que cada mulher merece sentir-se confiante e poderosa. Com uma seleção exclusiva de lingeries e produtos sensuais, atendemos a todas as suas necessidades para explorar sua essência feminina. Enviamos para todo o Brasil, entregando qualidade e prazer em cada compra.
+          <span class="text-gold-600 text-xs uppercase tracking-[.3em] font-semibold">Sobre a Lux Lingerie</span>
+          <h2 class="font-serif text-4xl sm:text-5xl text-wine-900 mt-4 leading-tight">Liberdade para ser você</h2>
+          <p class="mt-6 text-lg text-ink/70 leading-relaxed">
+            A Lux Lingerie nasceu para valorizar a intimidade sem regras e sem julgamentos. Acreditamos que se sentir bem com o próprio corpo e descobrir o que traz prazer são experiências únicas.
           </p>
-          <div class="mt-10 grid grid-cols-3 gap-6 text-center">
-            <div class="bg-white rounded-2xl py-5 shadow-sm">
-              <p class="font-display text-3xl text-wine-700 font-semibold">100%</p>
-              <p class="text-xs text-wine-800/70 mt-1">Envio discreto</p>
+          <p class="mt-5 text-lg text-wine-700 font-medium flex items-center gap-3">
+            <svg class="w-6 h-6 text-gold-500 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></svg>
+            Estamos em Ribeirão Preto e enviamos para todo o Brasil.
+          </p>
+        </div>
+        <div class="reveal rounded-[2rem] overflow-hidden shadow-soft aspect-[5/4] img-fallback">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1400&q=80"
+               alt="Mulher feliz e à vontade" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'" />
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUE ESCOLHER -->
+    <section class="py-24 sm:py-32 bg-blush">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="reveal text-center max-w-2xl mx-auto">
+          <span class="text-gold-600 text-xs uppercase tracking-[.3em] font-semibold">Diferenciais</span>
+          <h2 class="font-serif text-4xl sm:text-5xl text-wine-900 mt-4">Por que escolher a Lux?</h2>
+        </div>
+
+        <div class="mt-16 grid md:grid-cols-3 gap-6 lg:gap-8">
+          <article class="reveal group bg-white rounded-3xl p-8 shadow-soft hover:-translate-y-1.5 transition duration-300 border border-wine-100">
+            <div class="w-14 h-14 rounded-2xl bg-wine-900 text-gold-400 flex items-center justify-center mb-6 group-hover:bg-gold-500 group-hover:text-wine-950 transition">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.500c0 5-9 11.500-9 11.500S3 13.500 3 8.500a4.800 4.800 0 0 1 9-2.300 4.800 4.800 0 0 1 9 2.300z"/></svg>
             </div>
-            <div class="bg-white rounded-2xl py-5 shadow-sm">
-              <p class="font-display text-3xl text-wine-700 font-semibold">Brasil</p>
-              <p class="text-xs text-wine-800/70 mt-1">Entrega nacional</p>
+            <h3 class="font-serif text-2xl text-wine-900 leading-snug">Lingerie e sexshop em um só lugar</h3>
+            <p class="mt-4 text-ink/70 leading-relaxed">Encontre produtos para diferentes momentos e descubra o que combina com você.</p>
+          </article>
+
+          <article class="reveal group bg-white rounded-3xl p-8 shadow-soft hover:-translate-y-1.5 transition duration-300 border border-wine-100">
+            <div class="w-14 h-14 rounded-2xl bg-wine-900 text-gold-400 flex items-center justify-center mb-6 group-hover:bg-gold-500 group-hover:text-wine-950 transition">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m12 3 1.900 5.100L19 10l-5.100 1.900L12 17l-1.900-5.100L5 10l5.100-1.900L12 3zM19 16l.8 2.200L22 19l-2.200.8L19 22l-.8-2.200L16 19l2.200-.8L19 16z"/></svg>
             </div>
-            <div class="bg-white rounded-2xl py-5 shadow-sm">
-              <p class="font-display text-3xl text-wine-700 font-semibold">VIP</p>
-              <p class="text-xs text-wine-800/70 mt-1">Atendimento</p>
+            <h3 class="font-serif text-2xl text-wine-900 leading-snug">Para viver sua intimidade à sua maneira</h3>
+            <p class="mt-4 text-ink/70 leading-relaxed">Explore suas preferências com liberdade, no seu ritmo.</p>
+          </article>
+
+          <article class="reveal group bg-white rounded-3xl p-8 shadow-soft hover:-translate-y-1.5 transition duration-300 border border-wine-100">
+            <div class="w-14 h-14 rounded-2xl bg-wine-900 text-gold-400 flex items-center justify-center mb-6 group-hover:bg-gold-500 group-hover:text-wine-950 transition">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7h11v9H3zM14 10h4l3 3v3h-7zM7 19a1.500 1.500 0 1 0 0-3 1.500 1.500 0 0 0 0 3zm10 0a1.500 1.500 0 1 0 0-3 1.500 1.500 0 0 0 0 3z"/></svg>
             </div>
+            <h3 class="font-serif text-2xl text-wine-900 leading-snug">De Ribeirão Preto para todo o Brasil</h3>
+            <p class="mt-4 text-ink/70 leading-relaxed">Escolha seus produtos online e receba onde estiver.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="py-24 sm:py-32 bg-white">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="reveal relative rounded-[2rem] bg-gradient-to-br from-wine-900 via-wine-800 to-wine-950 text-white p-8 sm:p-14 shadow-soft overflow-hidden">
+          <div class="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-gold-500/15 blur-2xl"></div>
+          <div class="relative grid md:grid-cols-5 gap-10 items-center">
+            <div class="md:col-span-3">
+              <span class="text-gold-400 text-xs uppercase tracking-[.3em] font-semibold">Contato</span>
+              <h2 class="font-serif text-4xl sm:text-5xl mt-4 leading-tight">Ficou com alguma dúvida?</h2>
+              <p class="mt-5 text-white/75 text-lg font-light leading-relaxed">
+                Quer saber mais sobre os produtos ou como fazer seu pedido? Fale com a Lux Lingerie pelo WhatsApp.
+              </p>
+              <a href="https://wa.me/5516992453382" target="_blank" rel="noopener"
+                 class="mt-8 inline-flex items-center gap-3 rounded-full bg-[#25D366] hover:bg-[#1fb857] text-white font-semibold px-8 py-4 transition shadow-lg hover:-translate-y-0.5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4h.1c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.800 1 1-3.700-.2-.4a9.800 9.800 0 0 1-1.500-5.200c0-5.400 4.400-9.800 9.900-9.800 2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.900-9.800 9.900zm5.400-7.400c-.3-.1-1.800-.9-2-1-.3-.1-.5-.1-.7.1-.2.300-.8 1-.9 1.200-.2.200-.3.200-.6.100-.3-.1-1.200-.4-2.300-1.400-.9-.8-1.400-1.700-1.600-2-.2-.3 0-.5.100-.6l.4-.5c.1-.2.200-.3.300-.5.1-.2 0-.4 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.400s1 2.800 1.200 3c.1.200 2 3.100 4.900 4.300.7.300 1.200.5 1.600.6.700.2 1.300.2 1.800.1.500-.1 1.800-.7 2-1.400.3-.7.300-1.300.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg>
+                Conversar no WhatsApp
+              </a>
+            </div>
+
+            <ul class="md:col-span-2 space-y-5 text-white/90">
+              <li class="flex items-start gap-4">
+                <span class="w-11 h-11 shrink-0 rounded-full bg-white/10 flex items-center justify-center text-gold-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 5z"/></svg>
+                </span>
+                <span class="pt-2.5">(16) 99245-3382</span>
+              </li>
+              <li class="flex items-start gap-4">
+                <span class="w-11 h-11 shrink-0 rounded-full bg-white/10 flex items-center justify-center text-gold-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.500 7-12a7 7 0 1 0-14 0c0 5.500 7 12 7 12zm0-9a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+                </span>
+                <span class="pt-2.5">Ribeirão Preto — SP</span>
+              </li>
+              <li class="flex items-start gap-4">
+                <span class="w-11 h-11 shrink-0 rounded-full bg-white/10 flex items-center justify-center text-gold-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/></svg>
+                </span>
+                <span class="pt-2.5">Envios para todo o Brasil</span>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- DIFERENCIAIS -->
-    <section id="diferenciais" class="py-24 lg:py-32 bg-wine-950 relative overflow-hidden">
-      <div class="absolute -top-32 -right-32 w-96 h-96 bg-wine-700/30 rounded-full blur-3xl"></div>
-      <div class="absolute -bottom-32 -left-32 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl"></div>
-
-      <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto reveal">
-          <span class="text-gold-400 uppercase tracking-[.3em] text-xs font-semibold">Diferenciais</span>
-          <h2 class="font-display text-4xl lg:text-5xl mt-4 font-semibold text-white">Por Que Escolher A Lux Lingerie?</h2>
-          <div class="w-16 h-px bg-gold-500 mx-auto mt-6"></div>
-        </div>
-
-        <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          <div class="reveal bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-8 hover:bg-white/10 hover:-translate-y-1 transition duration-300">
-            <div class="w-14 h-14 rounded-full bg-gold-500/15 text-gold-400 flex items-center justify-center">
-              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
-            </div>
-            <h3 class="font-display text-2xl text-white mt-6 font-semibold">Variedade</h3>
-            <p class="text-white/70 mt-3 font-light text-sm leading-relaxed">Diversas opções que atendem todos os estilos e desejos.</p>
-          </div>
-
-          <div class="reveal bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-8 hover:bg-white/10 hover:-translate-y-1 transition duration-300">
-            <div class="w-14 h-14 rounded-full bg-gold-500/15 text-gold-400 flex items-center justify-center">
-              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z"/></svg>
-            </div>
-            <h3 class="font-display text-2xl text-white mt-6 font-semibold">Qualidade</h3>
-            <p class="text-white/70 mt-3 font-light text-sm leading-relaxed">Produtos selecionados com atenção aos detalhes.</p>
-          </div>
-
-          <div class="reveal bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-8 hover:bg-white/10 hover:-translate-y-1 transition duration-300">
-            <div class="w-14 h-14 rounded-full bg-gold-500/15 text-gold-400 flex items-center justify-center">
-              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 7.5l-.625 10.632a2.25 2.25 0 01-2.247 2.118H6.622a2.25 2.25 0 01-2.247-2.118L3.75 7.5M10 11.25h4M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"/></svg>
-            </div>
-            <h3 class="font-display text-2xl text-white mt-6 font-semibold">Conforto na Entrega</h3>
-            <p class="text-white/70 mt-3 font-light text-sm leading-relaxed">Envio rápido e discreto, com toda a segurança.</p>
-          </div>
-
-          <div class="reveal bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-8 hover:bg-white/10 hover:-translate-y-1 transition duration-300">
-            <div class="w-14 h-14 rounded-full bg-gold-500/15 text-gold-400 flex items-center justify-center">
-              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>
-            </div>
-            <h3 class="font-display text-2xl text-white mt-6 font-semibold">Atendimento Exclusivo</h3>
-            <p class="text-white/70 mt-3 font-light text-sm leading-relaxed">Nossa equipe está pronta para ajudar você a escolher o que há de melhor para o seu estilo.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DEPOIMENTOS -->
-    <section id="depoimentos" class="py-24 lg:py-32 bg-blush">
-      <div class="max-w-7xl mx-auto px-5 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto reveal">
-          <span class="text-gold-600 uppercase tracking-[.3em] text-xs font-semibold">Depoimentos</span>
-          <h2 class="font-display text-4xl lg:text-5xl mt-4 font-semibold text-wine-900">O Que Nossas Clientes Dizem</h2>
-          <div class="w-16 h-px bg-gold-500 mx-auto mt-6"></div>
-        </div>
-
-        <div class="mt-16 grid md:grid-cols-3 gap-8">
-          <figure class="reveal bg-white rounded-3xl p-8 shadow-lg relative">
-            <span class="absolute -top-6 left-8 font-display text-8xl text-gold-500 leading-none">“</span>
-            <div class="flex gap-1 text-gold-500 mt-4" aria-label="5 estrelas">★★★★★</div>
-            <blockquote class="mt-4 text-wine-900/85 leading-relaxed">"Comprei minha lingerie favorita e não poderia estar mais feliz! A qualidade é incrível!"</blockquote>
-            <figcaption class="mt-6 flex items-center gap-3">
-              <span class="w-11 h-11 rounded-full bg-wine-700 text-white flex items-center justify-center font-semibold">A</span>
-              <span class="font-semibold text-wine-900">Ana S.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="reveal bg-white rounded-3xl p-8 shadow-lg relative md:-translate-y-4">
-            <span class="absolute -top-6 left-8 font-display text-8xl text-gold-500 leading-none">“</span>
-            <div class="flex gap-1 text-gold-500 mt-4" aria-label="5 estrelas">★★★★★</div>
-            <blockquote class="mt-4 text-wine-900/85 leading-relaxed">"As entregas são rápidas e o atendimento é excepcional!"</blockquote>
-            <figcaption class="mt-6 flex items-center gap-3">
-              <span class="w-11 h-11 rounded-full bg-wine-700 text-white flex items-center justify-center font-semibold">F</span>
-              <span class="font-semibold text-wine-900">Fernanda M.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="reveal bg-white rounded-3xl p-8 shadow-lg relative">
-            <span class="absolute -top-6 left-8 font-display text-8xl text-gold-500 leading-none">“</span>
-            <div class="flex gap-1 text-gold-500 mt-4" aria-label="5 estrelas">★★★★★</div>
-            <blockquote class="mt-4 text-wine-900/85 leading-relaxed">"Amei a variedade e como me senti linda!"</blockquote>
-            <figcaption class="mt-6 flex items-center gap-3">
-              <span class="w-11 h-11 rounded-full bg-wine-700 text-white flex items-center justify-center font-semibold">C</span>
-              <span class="font-semibold text-wine-900">Carla R.</span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTATO / CTA -->
-    <section id="contato" class="relative py-24 lg:py-32 img-fallback overflow-hidden">
-      <img loading="lazy" src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=1920&q=80" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'">
-      <div class="absolute inset-0 bg-wine-950/85"></div>
-
-      <div class="relative max-w-3xl mx-auto px-5 lg:px-8 text-center reveal">
-        <span class="text-gold-400 uppercase tracking-[.3em] text-xs font-semibold">Contato</span>
-        <h2 class="font-display text-4xl lg:text-6xl mt-4 font-semibold text-white leading-tight">Pronta para Transformar Suas Noites?</h2>
-        <div class="w-16 h-px bg-gold-500 mx-auto mt-6"></div>
-        <p class="mt-8 text-lg text-white/85 font-light">Entre em contato e descubra como podemos ajudar você a se sentir ainda mais especial!</p>
-
-        <a href="tel:+5516992453382" class="mt-8 inline-flex items-center gap-3 text-2xl md:text-3xl font-display text-gold-400 hover:text-gold-300 transition">
-          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
-          16 99245-3382
+    <!-- CHAMADA FINAL -->
+    <section class="relative py-28 sm:py-36 overflow-hidden img-fallback">
+      <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=2000&q=80"
+           alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'" />
+      <div class="absolute inset-0 bg-wine-950/80"></div>
+      <div class="reveal relative max-w-3xl mx-auto px-5 sm:px-8 text-center text-white">
+        <h2 class="font-serif text-4xl sm:text-6xl leading-tight">Descubra o que faz você se <span class="italic text-gold-400">sentir bem</span></h2>
+        <p class="mt-6 text-lg sm:text-xl text-white/80 font-light leading-relaxed">
+          Explore a Lux Lingerie e encontre produtos para celebrar sua intimidade do seu jeito.
+        </p>
+        <a href="#lingerie" class="mt-10 inline-flex items-center rounded-full bg-gold-500 hover:bg-gold-400 text-wine-950 font-semibold px-10 py-4 transition shadow-soft hover:-translate-y-0.5">
+          Ver produtos
         </a>
-
-        <div class="mt-10">
-          <a href="https://wa.me/5516992453382?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20equipe%20da%20A%20Lux%20Lingerie." target="_blank" rel="noopener" class="inline-flex items-center gap-3 bg-gold-500 hover:bg-gold-400 text-wine-950 font-semibold px-10 py-4 rounded-full shadow-2xl shadow-black/40 transition hover:-translate-y-0.5">
-            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.500.7.3 1.300.5 1.700.6.700.2 1.400.2 1.900.1.600-.1 1.700-.7 2-1.400.2-.7.2-1.300.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15.100L2 22l5-1.300A10 10 0 1012 2z"/></svg>
-            Fale Conosco
-          </a>
-        </div>
       </div>
     </section>
   </main>
 
   <!-- FOOTER -->
-  <footer class="bg-wine-950 text-white/70 pt-14 pb-24 md:pb-10">
-    <div class="max-w-7xl mx-auto px-5 lg:px-8 text-center">
-      <a href="#inicio" class="font-display text-3xl text-white">A Lux <span class="text-gold-400 italic">Lingerie</span></a>
-      <p class="mt-4 text-sm">A Lux Lingerie | Enviando prazer e estilo para todo o Brasil.</p>
-      <nav class="mt-6 flex flex-wrap justify-center gap-x-4 gap-y-2 text-sm">
-        <a href="#" class="hover:text-gold-400 transition">Política de Privacidade</a>
-        <span class="text-white/30">|</span>
-        <a href="#" class="hover:text-gold-400 transition">Trocas e Devoluções</a>
-        <span class="text-white/30">|</span>
-        <a href="#" class="hover:text-gold-400 transition">Ajuda</a>
+  <footer class="bg-ink text-white/70">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14 grid md:grid-cols-3 gap-10">
+      <div>
+        <p class="font-serif text-3xl text-white font-semibold">Lux Lingerie</p>
+        <p class="mt-3 text-gold-300 text-sm">Sua intimidade. Seu estilo. Seu prazer.</p>
+      </div>
+      <nav class="flex flex-wrap md:justify-center gap-x-6 gap-y-3 text-sm font-medium" aria-label="Rodapé">
+        <a href="#lingerie" class="hover:text-gold-400 transition">Lingerie</a>
+        <a href="#sexshop" class="hover:text-gold-400 transition">Sexshop</a>
+        <a href="#sobre" class="hover:text-gold-400 transition">Sobre</a>
+        <a href="#contato" class="hover:text-gold-400 transition">Contato</a>
       </nav>
-      <div class="w-full h-px bg-white/10 my-8"></div>
-      <p class="text-xs text-white/45">Site destinado a maiores de 18 anos. © <span id="year">2025</span> Lux Lingerie. Todos os direitos reservados.</p>
+      <div class="text-sm space-y-2 md:text-right">
+        <p>WhatsApp: <a href="https://wa.me/5516992453382" target="_blank" rel="noopener" class="text-white hover:text-gold-400 transition">(16) 99245-3382</a></p>
+        <p>Ribeirão Preto — SP | Envios para todo o Brasil</p>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 text-center text-xs text-white/40 px-5">
+      © <span id="year"></span> Lux Lingerie. Todos os direitos reservados. Produtos de sexshop destinados a maiores de 18 anos.
+      <span class="mx-2">•</span>
+      <a href="#admin" class="hover:text-gold-400 transition">Área administrativa</a>
     </div>
   </footer>
 
   <!-- WHATSAPP FLUTUANTE -->
-  <a href="https://wa.me/5516992453382?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" class="wa-pulse fixed bottom-5 right-5 z-50 w-16 h-16 rounded-full bg-[#25D366] hover:bg-[#1ebe5a] text-white flex items-center justify-center shadow-2xl transition hover:scale-110">
-    <svg class="w-9 h-9" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.600 15.100L2 22l5-1.300A10 10 0 1012 2z"/></svg>
+  <a href="https://wa.me/5516992453382" target="_blank" rel="noopener" aria-label="Falar com a Lux Lingerie pelo WhatsApp"
+     class="wa-pulse fixed bottom-5 right-5 sm:bottom-8 sm:right-8 z-50 w-16 h-16 rounded-full bg-[#25D366] hover:bg-[#1fb857] text-white flex items-center justify-center shadow-2xl transition hover:scale-110">
+    <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4h.1c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.800 1 1-3.700-.2-.4a9.800 9.800 0 0 1-1.500-5.200c0-5.400 4.400-9.800 9.900-9.800 2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.900-9.800 9.900zm5.400-7.400c-.3-.1-1.800-.9-2-1-.3-.1-.5-.1-.7.1-.2.300-.8 1-.9 1.200-.2.200-.3.200-.6.100-.3-.1-1.200-.4-2.300-1.400-.9-.8-1.400-1.700-1.600-2-.2-.3 0-.5.100-.6l.4-.5c.1-.2.200-.3.300-.5.1-.2 0-.4 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.400s1 2.800 1.200 3c.1.200 2 3.100 4.900 4.300.7.300 1.200.5 1.600.6.700.2 1.300.2 1.800.1.500-.1 1.800-.7 2-1.400.3-.7.300-1.300.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg>
   </a>
+</div>
 
-  <script>
-    // Menu mobile
-    const menuBtn = document.getElementById('menuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+<!-- ======================= PAINEL ADMINISTRADOR ======================= -->
+<div id="admin" class="hidden min-h-screen bg-blush">
 
-    // Animação de entrada ao rolar
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  <!-- LOGIN -->
+  <section id="adminLogin" class="min-h-screen flex items-center justify-center px-5 py-12 bg-gradient-to-br from-wine-950 via-wine-900 to-wine-800">
+    <div class="w-full max-w-md bg-white rounded-3xl shadow-soft p-8 sm:p-10">
+      <div class="text-center">
+        <p class="font-serif text-4xl text-wine-900 font-semibold">Lux<span class="text-gold-500">.</span></p>
+        <p class="text-[11px] uppercase tracking-[.35em] text-gold-600 mt-1">Área administrativa</p>
+        <h1 class="font-serif text-2xl text-wine-900 mt-6">Entrar no painel</h1>
+      </div>
+      <form id="loginForm" class="mt-8 space-y-5" autocomplete="off">
+        <div>
+          <label for="loginEmail" class="block text-sm font-medium text-ink/80 mb-1.5">E-mail</label>
+          <input id="loginEmail" type="email" required class="field" placeholder="seu@email.com" />
+        </div>
+        <div>
+          <label for="loginPass" class="block text-sm font-medium text-ink/80 mb-1.5">Senha</label>
+          <input id="loginPass" type="password" required class="field" placeholder="••••••••" />
+        </div>
+        <p id="loginError" class="hidden text-sm text-wine-600 bg-wine-50 border border-wine-200 rounded-xl px-4 py-3">E-mail ou senha incorretos.</p>
+        <button type="submit" class="w-full rounded-full bg-wine-900 hover:bg-wine-700 text-white font-semibold py-3.5 transition shadow-soft">Entrar</button>
+      </form>
+      <a href="#inicio" class="block text-center text-sm text-ink/60 hover:text-wine-700 mt-6 transition">← Voltar ao site</a>
+    </div>
+  </section>
 
-    // Ano atual
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <!-- DASHBOARD -->
+  <section id="adminPanel" class="hidden">
+    <header class="bg-wine-950 text-white sticky top-0 z-40 shadow-lg">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="font-serif text-2xl font-semibold">Lux<span class="text-gold-400">.</span></span>
+          <span class="hidden sm:inline text-[11px] uppercase tracking-[.3em] text-gold-300">Painel administrativo</span>
+        </div>
+        <div class="flex items-center gap-2 sm:gap-3 text-sm">
+          <a href="#inicio" class="rounded-full border border-white/30 hover:bg-white hover:text-wine-900 px-4 py-2 transition">Ver site</a>
+          <button id="logoutBtn" class="rounded-full bg-gold-500 hover:bg-gold-400 text-wine-950 font-semibold px-4 py-2 transition">Sair</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-10 grid lg:grid-cols-5 gap-8">
+
+      <!-- FORMULÁRIO -->
+      <div class="lg:col-span-2">
+        <div class="bg-white rounded-3xl shadow-soft p-6 sm:p-8 border border-wine-100 lg:sticky lg:top-24">
+          <h2 id="formTitle" class="font-serif text-2xl text-wine-900">Adicionar produto</h2>
+          <form id="productForm" class="mt-6 space-y-4">
+            <input type="hidden" id="pId" />
+            <div>
+              <label class="block text-sm font-medium mb-1.5" for="pName">Nome do produto</label>
+              <input id="pName" required maxlength="80" class="field" placeholder="Ex.: Conjunto Renda Bordô" />
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="block text-sm font-medium mb-1.5" for="pCat">Categoria</label>
+                <select id="pCat" class="field">
+                  <option value="lingerie">Lingerie</option>
+                  <option value="sexshop">Sexshop</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium mb-1.5" for="pPrice">Preço (R$)</label>
+                <input id="pPrice" type="number" min="0" step="0.01" required class="field" placeholder="99,90" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-1.5" for="pDesc">Descrição</label>
+              <textarea id="pDesc" rows="3" maxlength="220" class="field" placeholder="Tamanhos, cores, detalhes…"></textarea>
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-1.5" for="pImg">URL da imagem</label>
+              <input id="pImg" type="url" class="field" placeholder="https://images.unsplash.com/..." />
+              <p class="text-xs text-ink/50 mt-2 mb-1.5">ou envie uma foto do seu computador/celular:</p>
+              <input id="pFile" type="file" accept="image/*" class="block w-full text-sm text-ink/70 file:mr-3 file:rounded-full file:border-0 file:bg-wine-900 file:text-white file:px-4 file:py-2 file:cursor-pointer hover:file:bg-wine-700" />
+              <div id="imgPreview" class="hidden mt-3 w-28 h-36 rounded-xl overflow-hidden border border-wine-200 img-fallback"><img alt="Pré-visualização" class="w-full h-full object-cover" /></div>
+            </div>
+            <label class="flex items-center gap-3 text-sm font-medium cursor-pointer">
+              <input id="pAvail" type="checkbox" checked class="w-5 h-5 accent-[#4a0e24]" />
+              Disponível para compra
+            </label>
+            <p id="formMsg" class="hidden text-sm rounded-xl px-4 py-3"></p>
+            <div class="flex gap-3 pt-2">
+              <button type="submit" class="flex-1 rounded-full bg-wine-900 hover:bg-wine-700 text-white font-semibold py-3 transition shadow-soft">Salvar produto</button>
+              <button type="button" id="cancelEdit" class="hidden rounded-full border border-wine-200 text-wine-800 hover:bg-wine-50 font-semibold px-5 py-3 transition">Cancelar</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- LISTA -->
+      <div class="lg:col-span-3 space-y-8">
+        <div class="grid grid-cols-3 gap-4">
+          <div class="bg-white rounded-2xl p-5 border border-wine-100 shadow-soft"><p class="text-xs uppercase tracking-widest text-ink/50">Total</p><p id="statTotal" class="font-serif text-3xl text-wine-900 mt-1">0</p></div>
+          <div class="bg-white rounded-2xl p-5 border border-wine-100 shadow-soft"><p class="text-xs uppercase tracking-widest text-ink/50">Lingerie</p><p id="statLing" class="font-serif text-3xl text-wine-900 mt-1">0</p></div>
+          <div class="bg-white rounded-2xl p-5 border border-wine-100 shadow-soft"><p class="text-xs uppercase tracking-widest text-ink/50">Sexshop</p><p id="statSex" class="font-serif text-3xl text-wine-900 mt-1">0</p></div>
+        </div>
+
+        <div class="bg-white rounded-3xl shadow-soft border border-wine-100 overflow-hidden">
+          <div class="flex flex-wrap items-center justify-between gap-3 p-5 sm:p-6 border-b border-wine-100">
+            <h2 class="font-serif text-2xl text-wine-900">Produtos cadastrados</h2>
+            <div class="flex items-center gap-2">
+              <select id="filterCat" class="field !w-auto !py-2 text-sm">
+                <option value="all">Todas as categorias</option>
+                <option value="lingerie">Lingerie</option>
+                <option value="sexshop">Sexshop</option>
+              </select>
+            </div>
+          </div>
+          <ul id="adminList" class="divide-y divide-wine-100"></ul>
+        </div>
+
+        <!-- Configurações -->
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div class="bg-white rounded-3xl shadow-soft border border-wine-100 p-6">
+            <h3 class="font-serif text-xl text-wine-900">Alterar acesso</h3>
+            <form id="credForm" class="mt-4 space-y-3">
+              <input id="newEmail" type="email" required class="field" placeholder="Novo e-mail" />
+              <input id="newPass" type="password" required minlength="6" class="field" placeholder="Nova senha (mín. 6 caracteres)" />
+              <button class="w-full rounded-full bg-wine-900 hover:bg-wine-700 text-white font-semibold py-2.5 text-sm transition">Atualizar login</button>
+              <p id="credMsg" class="hidden text-sm"></p>
+            </form>
+          </div>
+          <div class="bg-white rounded-3xl shadow-soft border border-wine-100 p-6">
+            <h3 class="font-serif text-xl text-wine-900">Restaurar vitrine</h3>
+            <p class="text-sm text-ink/60 mt-3">Volta os produtos de exemplo originais. Seus produtos cadastrados serão apagados.</p>
+            <button id="resetBtn" class="mt-4 w-full rounded-full border border-wine-300 text-wine-700 hover:bg-wine-50 font-semibold py-2.5 text-sm transition">Restaurar produtos de exemplo</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Configurações ---------- */
+  var WA_NUMBER = '5516992453382';
+  var KEY_PRODUCTS = 'lux_products_v1';
+  var KEY_CREDS = 'lux_admin_creds_v1';
+  var KEY_SESSION = 'lux_admin_session_v1';
+  var DEFAULT_CREDS = { email: 'administrador@gmail.com', pass: 'administrador123' };
+  var U = function (id, w) { return 'https://images.unsplash.com/' + id + '?auto=format&fit=crop&w=' + (w || 800) + '&q=80'; };
+
+  var SEED = [
+    { id: 'l1', cat: 'lingerie', name: 'Conjunto Renda Bordô', price: 129.90, desc: 'Sutiã e calcinha em renda delicada com acabamento acetinado.', img: U('photo-1515886657613-9f3515b0c78f'), avail: true },
+    { id: 'l2', cat: 'lingerie', name: 'Body Elegance Preto', price: 149.90, desc: 'Body com transparência e decote sofisticado.', img: U('photo-1469334031218-e382a71b716b'), avail: true },
+    { id: 'l3', cat: 'lingerie', name: 'Camisola de Cetim Champagne', price: 119.90, desc: 'Camisola fluida em cetim, toque suave e caimento perfeito.', img: U('photo-1490481651871-ab68de25d43d'), avail: true },
+    { id: 'l4', cat: 'lingerie', name: 'Conjunto Romance Rosé', price: 99.90, desc: 'Conjunto leve com laços e detalhes em renda floral.', img: U('photo-1522337360788-8b13dee7a37e'), avail: true },
+    { id: 'l5', cat: 'lingerie', name: 'Robe de Seda Vinho', price: 169.90, desc: 'Robe longo para momentos de charme e conforto.', img: U('photo-1512496015851-a90fb38ba796'), avail: true },
+    { id: 'l6', cat: 'lingerie', name: 'Cinta Liga Dourada', price: 79.90, desc: 'Acessório ousado com ajuste regulável e fecho metálico.', img: U('photo-1469334031218-e382a71b716b', 801), avail: false },
+    { id: 's1', cat: 'sexshop', name: 'Óleo para Massagem Sensual', price: 49.90, desc: 'Óleo aromático com toque aveludado, ideal para massagens a dois.', img: U('photo-1541643600914-78b084683601'), avail: true },
+    { id: 's2', cat: 'sexshop', name: 'Gel Aromatizado Comestível', price: 29.90, desc: 'Sabores variados, sensação agradável e fácil de usar.', img: U('photo-1596462502278-27bfdc403348'), avail: true },
+    { id: 's3', cat: 'sexshop', name: 'Vela Aromática para Massagem', price: 59.90, desc: 'Cera que derrete em óleo morno e perfuma o ambiente.', img: U('photo-1541643600914-78b084683601', 801), avail: true },
+    { id: 's4', cat: 'sexshop', name: 'Venda de Cetim', price: 34.90, desc: 'Acessório macio para despertar novas sensações.', img: U('photo-1596462502278-27bfdc403348', 801), avail: true },
+    { id: 's5', cat: 'sexshop', name: 'Kit Jogos para Casais', price: 69.90, desc: 'Cartas e desafios para tornar a noite mais divertida.', img: U('photo-1541643600914-78b084683601', 802), avail: true },
+    { id: 's6', cat: 'sexshop', name: 'Perfume Íntimo Sedução', price: 54.90, desc: 'Fragrância suave e envolvente para usar no corpo.', img: U('photo-1596462502278-27bfdc403348', 802), avail: false }
+  ];
+
+  /* ---------- Utilidades ---------- */
+  var $ = function (id) { return document.getElementById(id); };
+  var brl = function (n) { return Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }); };
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function safeUrl(u) {
+    return /^(https:\/\/|http:\/\/|data:image\/)/i.test(u || '') ? u : '';
+  }
+  function load(key, fallback) {
+    try { var v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; } catch (e) { return fallback; }
+  }
+  function save(key, val) {
+    try { localStorage.setItem(key, JSON.stringify(val)); return true; } catch (e) { return false; }
+  }
+  function getProducts() {
+    var p = load(KEY_PRODUCTS, null);
+    if (!Array.isArray(p)) { p = SEED.slice(); save(KEY_PRODUCTS, p); }
+    return p;
+  }
+  function getCreds() { return load(KEY_CREDS, DEFAULT_CREDS); }
+  function waLink(p) {
+    var msg = 'Olá! Tenho interesse neste produto da Lux Lingerie: ' + p.name + ' (' + brl(p.price) + '). Ainda está disponível?';
+    return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
+  }
+
+  /* ---------- Vitrine pública ---------- */
+  function buildCard(p, dark) {
+    var card = el('article', 'group rounded-2xl sm:rounded-3xl overflow-hidden flex flex-col transition duration-300 hover:-translate-y-1.5 ' +
+      (dark ? 'bg-white/5 border border-white/10 hover:border-gold-400/50' : 'bg-white border border-wine-100 shadow-soft'));
+
+    var imgWrap = el('div', 'relative aspect-[3/4] overflow-hidden img-fallback');
+    var url = safeUrl(p.img);
+    if (url) {
+      var img = new Image();
+      img.alt = p.name; img.loading = 'lazy';
+      img.className = 'w-full h-full object-cover transition duration-500 group-hover:scale-105' + (p.avail ? '' : ' grayscale opacity-70');
+      img.onerror = function () { img.style.display = 'none'; };
+      img.src = url;
+      imgWrap.appendChild(img);
+    }
+    if (!p.avail) {
+      imgWrap.appendChild(el('span', 'absolute top-3 left-3 bg-ink/80 text-white text-[11px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full', 'Esgotado'));
+    }
+    card.appendChild(imgWrap);
+
+    var body = el('div', 'p-4 sm:p-5 flex flex-col flex-1');
+    body.appendChild(el('h4', 'font-serif text-lg sm:text-xl leading-snug ' + (dark ? 'text-white' : 'text-wine-900'), p.name));
+    if (p.desc) body.appendChild(el('p', 'mt-2 text-sm leading-relaxed line-clamp-2 ' + (dark ? 'text-white/60' : 'text-ink/60'), p.desc));
+    body.appendChild(el('p', 'mt-3 text-xl font-semibold ' + (dark ? 'text-gold-400' : 'text-wine-700'), brl(p.price)));
+
+    var btn;
+    if (p.avail) {
+      btn = el('a', 'mt-4 inline-flex items-center justify-center gap-2 rounded-full text-sm font-semibold py-3 transition ' +
+        (dark ? 'bg-gold-500 hover:bg-gold-400 text-wine-950' : 'bg-wine-900 hover:bg-wine-700 text-white'), 'Comprar pelo WhatsApp');
+      btn.href = waLink(p); btn.target = '_blank'; btn.rel = 'noopener';
+    } else {
+      btn = el('span', 'mt-4 inline-flex items-center justify-center rounded-full text-sm font-semibold py-3 cursor-not-allowed ' +
+        (dark ? 'bg-white/10 text-white/40' : 'bg-wine-50 text-wine-300'), 'Indisponível');
+    }
+    var spacer = el('div', 'flex-1');
+    body.appendChild(spacer);
+    body.appendChild(btn);
+    card.appendChild(body);
+    return card;
+  }
+
+  function renderShowcase() {
+    var all = getProducts();
+    ['lingerie', 'sexshop'].forEach(function (cat) {
+      var grid = $('grid-' + cat);
+      var items = all.filter(function (p) { return p.cat === cat; });
+      grid.innerHTML = '';
+      if (!items.length) {
+        var empty = el('p', 'col-span-full text-center py-12 ' + (cat === 'sexshop' ? 'text-white/60' : 'text-ink/60'), 'Novidades chegando em breve. Fale com a gente pelo WhatsApp!');
+        grid.appendChild(empty);
+      }
+      items.forEach(function (p) { grid.appendChild(buildCard(p, cat === 'sexshop')); });
+      $('count-' + cat).textContent = items.length + (items.length === 1 ? ' item' : ' itens');
+    });
+  }
+
+  /* ---------- Painel admin ---------- */
+  function isLogged() { return sessionStorage.getItem(KEY_SESSION) === '1'; }
+
+  function showMsg(node, text, ok) {
+    node.textContent = text;
+    node.className = 'text-sm rounded-xl px-4 py-3 ' + (ok ? 'bg-green-50 text-green-700 border border-green-200' : 'bg-wine-50 text-wine-700 border border-wine-200');
+    clearTimeout(node._t);
+    node._t = setTimeout(function () { node.className = 'hidden'; }, 3500);
+  }
+
+  function renderAdmin() {
+    var all = getProducts();
+    $('statTotal').textContent = all.length;
+    $('statLing').textContent = all.filter(function (p) { return p.cat === 'lingerie'; }).length;
+    $('statSex').textContent = all.filter(function (p) { return p.cat === 'sexshop'; }).length;
+
+    var f = $('filterCat').value;
+    var list = $('adminList');
+    list.innerHTML = '';
+    var items = all.filter(function (p) { return f === 'all' || p.cat === f; });
+    if (!items.length) list.appendChild(el('li', 'p-8 text-center text-ink/50', 'Nenhum produto cadastrado.'));
+
+    items.forEach(function (p) {
+      var li = el('li', 'p-4 sm:p-5 flex items-center gap-4');
+      var th = el('div', 'w-16 h-20 shrink-0 rounded-xl overflow-hidden img-fallback');
+      var u = safeUrl(p.img);
+      if (u) { var im = new Image(); im.alt = ''; im.className = 'w-full h-full object-cover'; im.onerror = function () { im.style.display = 'none'; }; im.src = u; th.appendChild(im); }
+      li.appendChild(th);
+
+      var info = el('div', 'flex-1 min-w-0');
+      info.appendChild(el('p', 'font-semibold text-wine-900 truncate', p.name));
+      var meta = el('p', 'text-sm text-ink/60 mt-0.5');
+      meta.textContent = (p.cat === 'lingerie' ? 'Lingerie' : 'Sexshop') + ' • ' + brl(p.price);
+      info.appendChild(meta);
+      var st = el('span', 'inline-block mt-1.5 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full ' +
+        (p.avail ? 'bg-green-100 text-green-700' : 'bg-wine-100 text-wine-700'), p.avail ? 'Disponível' : 'Esgotado');
+      info.appendChild(st);
+      li.appendChild(info);
+
+      var actions = el('div', 'flex flex-col sm:flex-row gap-2 shrink-0');
+      var tog = el('button', 'text-xs font-semibold rounded-full border border-wine-200 hover:bg-wine-50 text-wine-800 px-3 py-1.5 transition', p.avail ? 'Marcar esgotado' : 'Marcar disponível');
+      tog.onclick = function () { p.avail = !p.avail; save(KEY_PRODUCTS, all); renderAdmin(); renderShowcase(); };
+      var ed = el('button', 'text-xs font-semibold rounded-full bg-gold-500 hover:bg-gold-400 text-wine-950 px-3 py-1.5 transition', 'Editar');
+      ed.onclick = function () { startEdit(p); };
+      var del = el('button', 'text-xs font-semibold rounded-full bg-wine-900 hover:bg-wine-700 text-white px-3 py-1.5 transition', 'Excluir');
+      del.onclick = function () {
+        if (confirm('Excluir "' + p.name + '"?')) {
+          save(KEY_PRODUCTS, all.filter(function (x) { return x.id !== p.id; }));
+          renderAdmin(); renderShowcase();
+        }
+      };
+      actions.appendChild(tog); actions.appendChild(ed); actions.appendChild(del);
+      li.appendChild(actions);
+      list.appendChild(li);
+    });
+  }
+
+  function setPreview(src) {
+    var box = $('imgPreview'), im = box.querySelector('img');
+    var u = safeUrl(src);
+    if (u) { im.src = u; box.classList.remove('hidden'); } else { im.removeAttribute('src'); box.classList.add('hidden'); }
+  }
+
+  function resetForm() {
+    $('productForm').reset();
+    $('pId').value = '';
+    $('pAvail').checked = true;
+    $('formTitle').textContent = 'Adicionar produto';
+    $('cancelEdit').classList.add('hidden');
+    setPreview('');
+  }
+
+  function startEdit(p) {
+    $('pId').value = p.id;
+    $('pName').value = p.name;
+    $('pCat').value = p.cat;
+    $('pPrice').value = p.price;
+    $('pDesc').value = p.desc || '';
+    $('pImg').value = (p.img && p.img.indexOf('data:') === 0) ? '' : (p.img || '');
+    $('pAvail').checked = !!p.avail;
+    $('formTitle').textContent = 'Editar produto';
+    $('cancelEdit').classList.remove('hidden');
+    $('pImg')._data = (p.img && p.img.indexOf('data:') === 0) ? p.img : '';
+    setPreview(p.img);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function resizeImage(file, cb) {
+    var reader = new FileReader();
+    reader.onload = function (e) {
+      var img = new Image();
+      img.onload = function () {
+        var max = 800, r = Math.min(1, max / Math.max(img.width, img.height));
+        var c = document.createElement('canvas');
+        c.width = Math.round(img.width * r); c.height = Math.round(img.height * r);
+        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+        cb(c.toDataURL('image/jpeg', 0.8));
+      };
+      img.src = e.target.result;
+    };
+    reader.readAsDataURL(file);
+  }
+
+  $('pFile').addEventListener('change', function () {
+    var f = this.files[0];
+    if (!f) return;
+    resizeImage(f, function (data) { $('pImg')._data = data; $('pImg').value = ''; setPreview(data); });
+  });
+  $('pImg').addEventListener('input', function () { this._data = ''; setPreview(this.value); });
+
+  $('productForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var all = getProducts();
+    var id = $('pId').value;
+    var img = $('pImg')._data || $('pImg').value.trim();
+    var price = parseFloat($('pPrice').value);
+    if (isNaN(price) || price < 0) { showMsg($('formMsg'), 'Informe um preço válido.', false); return; }
+    var data = {
+      id: id || 'p' + Date.now(),
+      cat: $('pCat').value,
+      name: $('pName').value.trim(),
+      price: price,
+      desc: $('pDesc').value.trim(),
+      img: img,
+      avail: $('pAvail').checked
+    };
+    if (id) { all = all.map(function (x) { return x.id === id ? data : x; }); }
+    else { all.unshift(data); }
+    if (!save(KEY_PRODUCTS, all)) { showMsg($('formMsg'), 'Não foi possível salvar (imagem muito grande). Use uma foto menor ou uma URL.', false); return; }
+    showMsg($('formMsg'), id ? 'Produto atualizado!' : 'Produto adicionado à vitrine!', true);
+    resetForm(); renderAdmin(); renderShowcase();
+  });
+
+  $('cancelEdit').addEventListener('click', resetForm);
+  $('filterCat').addEventListener('change', renderAdmin);
+
+  $('resetBtn').addEventListener('click', function () {
+    if (confirm('Restaurar os produtos de exemplo? Os produtos atuais serão apagados.')) {
+      save(KEY_PRODUCTS, SEED.slice()); resetForm(); renderAdmin(); renderShowcase();
+    }
+  });
+
+  $('credForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    save(KEY_CREDS, { email: $('newEmail').value.trim().toLowerCase(), pass: $('newPass').value });
+    var m = $('credMsg');
+    m.textContent = 'Login atualizado com sucesso!';
+    m.className = 'text-sm text-green-700';
+    this.reset();
+    setTimeout(function () { m.className = 'hidden'; }, 3500);
+  });
+
+  /* Login / logout */
+  $('loginForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var c = getCreds();
+    var ok = $('loginEmail').value.trim().toLowerCase() === c.email.toLowerCase() && $('loginPass').value === c.pass;
+    if (ok) {
+      sessionStorage.setItem(KEY_SESSION, '1');
+      $('loginError').classList.add('hidden');
+      this.reset();
+      route();
+    } else {
+      $('loginError').classList.remove('hidden');
+    }
+  });
+  $('logoutBtn').addEventListener('click', function () {
+    sessionStorage.removeItem(KEY_SESSION);
+    route();
+  });
+
+  /* ---------- Roteamento (#admin) ---------- */
+  function route() {
+    var isAdmin = location.hash === '#admin';
+    $('site').classList.toggle('hidden', isAdmin);
+    $('admin').classList.toggle('hidden', !isAdmin);
+    if (isAdmin) {
+      var logged = isLogged();
+      $('adminLogin').classList.toggle('hidden', logged);
+      $('adminPanel').classList.toggle('hidden', !logged);
+      if (logged) renderAdmin();
+      window.scrollTo(0, 0);
+    }
+  }
+  window.addEventListener('hashchange', route);
+
+  /* ---------- Site: header, menu, animações ---------- */
+  $('year').textContent = new Date().getFullYear();
+
+  var header = $('header');
+  var onScroll = function () {
+    if (window.scrollY > 40) header.classList.add('bg-wine-950/95', 'backdrop-blur', 'shadow-lg');
+    else header.classList.remove('bg-wine-950/95', 'backdrop-blur', 'shadow-lg');
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  var menuBtn = $('menuBtn'), mobileMenu = $('mobileMenu');
+  menuBtn.addEventListener('click', function () {
+    var open = mobileMenu.classList.toggle('hidden') === false;
+    menuBtn.setAttribute('aria-expanded', open);
+    if (open) header.classList.add('bg-wine-950/95');
+  });
+  document.querySelectorAll('.mobile-link').forEach(function (l) {
+    l.addEventListener('click', function () {
+      mobileMenu.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function (e) { io.observe(e); });
+
+  /* ---------- Início ---------- */
+  renderShowcase();
+  route();
+})();
+</script>
 </body>
 </html>
